@@ -1,0 +1,6 @@
+.env
+generated_projects/
+node_modules/
+venv/
+__pycache__/
+hardware.db
